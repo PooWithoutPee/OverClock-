@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e132310618a594b43b8703afa58852ba, type: 3}
+  m_Name: Strike
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  <Description>k__BackingField: 'Deal 6 damage.'
+  <UseWrittenDescription>k__BackingField: 0
+  <Mana>k__BackingField: 0
+  <Temp>k__BackingField: 15
+  <Image>k__BackingField: {fileID: 21300000, guid: 1b4a3665cc525f8468d80af81d6a3cfe, type: 3}
+  <ManualTargetEffect>k__BackingField:
+    rid: 8700000000009306301
+  <OtherEffects>k__BackingField: []
+  <TempCost>k__BackingField: 15
+  <RequiredOCLevel>k__BackingField: 0
+  <Rarity>k__BackingField: 0
+  <Exhaust>k__BackingField: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 8700000000009306301
+      type: {class: DealDamageEffect, ns: , asm: Assembly-CSharp}
+      data:
+        damageAmount: 6

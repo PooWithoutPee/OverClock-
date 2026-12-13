@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e132310618a594b43b8703afa58852ba, type: 3}
+  m_Name: Coolant
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  <Description>k__BackingField: 'Cool 40 temp.
+
+    Exhaust.'
+  <UseWrittenDescription>k__BackingField: 0
+  <Mana>k__BackingField: 0
+  <Temp>k__BackingField: 0
+  <Image>k__BackingField: {fileID: 21300000, guid: ecb45fb0e5cd4c1428a40e62465e6e85, type: 3}
+  <ManualTargetEffect>k__BackingField:
+    rid: -2
+  <OtherEffects>k__BackingField:
+  - <TargetMode>k__BackingField:
+      rid: 8700000000085115001
+    <Effect>k__BackingField:
+      rid: 8700000000085115002
+  <TempCost>k__BackingField: 0
+  <RequiredOCLevel>k__BackingField: 0
+  <Rarity>k__BackingField: 0
+  <Exhaust>k__BackingField: 1
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 8700000000085115001
+      type: {class: NoTM, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 8700000000085115002
+      type: {class: ChangeHeatEffect, ns: , asm: Assembly-CSharp}
+      data:
+        tempChange: -40
+        overclockChange: 0

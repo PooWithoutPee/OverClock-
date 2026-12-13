@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e132310618a594b43b8703afa58852ba, type: 3}
+  m_Name: Shockware
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  <Description>k__BackingField: 'Deal 16 damage to all enemies.
+
+    +1 OC level.'
+  <UseWrittenDescription>k__BackingField: 0
+  <Mana>k__BackingField: 0
+  <Temp>k__BackingField: 20
+  <Image>k__BackingField: {fileID: 21300000, guid: 1384c1d352af8224bbd33b47197f219a, type: 3}
+  <ManualTargetEffect>k__BackingField:
+    rid: -2
+  <OtherEffects>k__BackingField:
+  - <TargetMode>k__BackingField:
+      rid: 8700000000065880301
+    <Effect>k__BackingField:
+      rid: 8700000000065880302
+  - <TargetMode>k__BackingField:
+      rid: 8700000000065880303
+    <Effect>k__BackingField:
+      rid: 8700000000065880304
+  <TempCost>k__BackingField: 20
+  <RequiredOCLevel>k__BackingField: 0
+  <Rarity>k__BackingField: 0
+  <Exhaust>k__BackingField: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 8700000000065880301
+      type: {class: AllEnemiesTM, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 8700000000065880302
+      type: {class: DealDamageEffect, ns: , asm: Assembly-CSharp}
+      data:
+        damageAmount: 16
+    - rid: 8700000000065880303
+      type: {class: NoTM, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 8700000000065880304
+      type: {class: ChangeHeatEffect, ns: , asm: Assembly-CSharp}
+      data:
+        tempChange: 0
+        overclockChange: 1
